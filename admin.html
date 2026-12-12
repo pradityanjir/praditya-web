@@ -1,0 +1,27 @@
+<!doctype html><html lang="id">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Admin KaryaKu</title>
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+    <body>
+        <header>
+            <a class="logo" href="index.html">KARYA<span>KU.</span></a>
+        <nav>
+            <a href="index.html">Lihat Website</a>
+        </nav><b>ADMIN DEMO</b></header><main class="admin">
+            <small>PANEL PENGELOLAAN</small>
+            <h1>Dashboard Admin<span>.</span>
+            </h1><button class="btn" id="add">+ Tambah Produk</button>
+            <div class="stats">
+                <div>Total Produk <b id="nprod">0</b></div>
+                <div>Total Pesanan <b id="norder">0</b></div></div>
+                <h2>Daftar Produk</h2><div class="tablewrap">
+                    <table><thead><tr><th>Nama</th>
+    th>Kategori</th><th>Harga</th>
+    <th>Stok</th><th>Aksi</th></tr>
+    </thead><tbody id="rows"></tbody></table></div>
+    <h2>Pesanan Demo</h2><div id="orders"></div>
+    <p class="notice">Mode tanpa database: data disimpan di localStorage browser ini saja. Bukan untuk transaksi produksi.</p></main>
+    <div id="modal" class="modal"><form id="form"><button type="button" id="x" class="close">×</button><h2 id="formtitle">Tambah Produk</h2><input type="hidden" id="pid"><label>Nama produk<input id="name" required></label><label>Kategori<select id="cat"><option>TKR</option><option>DKV</option><option>TITL</option></select></label><label>Harga<input id="price" type="number" min="0" required></label><label>Stok<input id="stock" type="number" min="0" required></label><label>URL gambar<input id="image" type="url" placeholder="https://..."></label><label>Deskripsi<textarea id="desc"></textarea></label><button class="btn">Simpan</button></form></div><div id="toast"></div><script src="assets/js/admin.js"></script></body></html>
